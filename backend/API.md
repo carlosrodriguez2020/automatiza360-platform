@@ -23,9 +23,16 @@ Responses:
 
 ## GET /api/leads
 Lists leads, newest first.
-- Query params: `page` (default 1), `limit` (default 10, max 50)
+- Query params: `page` (integer >= 1, default 1), `limit` (integer 1–50, default 10)
 - **200** `{ "data": [ ...leads ], "page": 1, "limit": 10, "total": 42 }`
+- **400** `{ "errors": { "limit": "limit must be an integer between 1 and 50" } }` (invalid `page` or `limit`)
 
 ## GET /api/leads/:id
 - **200** the lead
+- **400** `{ "error": "Invalid id" }` (id is not a positive integer)
 - **404** `{ "error": "Lead not found" }`
+
+## Errors for any route
+- **400** `{ "error": "Invalid JSON" }` (malformed request body)
+- **404** `{ "error": "Not found" }` (unknown route)
+- **500** `{ "error": "Internal server error" }` (unexpected failure; details are never exposed)
