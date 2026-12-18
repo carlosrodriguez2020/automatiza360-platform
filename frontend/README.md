@@ -1,16 +1,22 @@
-# React + Vite
+# Frontend — Automatiza360
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Landing en React 19 + Vite. Instrucciones generales en el [README principal](../README.md).
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build
+npm run lint
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Dónde cambiar cada cosa
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| Quiero cambiar… | Archivo |
+|---|---|
+| Colores, tamaños de letra, espaciados | `src/styles/variables.css` |
+| Textos, métricas, FAQ, casos de uso | `src/data/content.js` |
+| Orden de las secciones | `src/App.jsx` |
+| Una sección concreta | `src/components/sections/` |
+| Botones, tarjetas, iconos reutilizables | `src/components/ui/` |
+| Validación del formulario | `src/utils/validateLead.js` |
+| Llamada al backend | `src/api/leads.js` (URL en `VITE_API_URL`) |
