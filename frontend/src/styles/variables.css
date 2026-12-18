@@ -1,0 +1,43 @@
+/* =========================================================
+   VARIABLES DE DISEÑO — edita aquí para cambiar toda la web
+   ========================================================= */
+:root {
+  /* Colores */
+  --bg: #070912;
+  --bg-elev: #0d1020;
+  --surface: #12162b;
+  --surface-2: #181d38;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text: #eef0ff;
+  --muted: #a0a6c9;
+
+  --primary: #7c5cff;
+  --primary-2: #22d3ee;
+  --success: #34d399;
+  --warning: #fbbf24;
+
+  --grad-btn: linear-gradient(135deg, #7c5cff 0%, #5b7cff 100%);
+  --grad-text: linear-gradient(120deg, #a99bff 0%, #22d3ee 100%);
+
+  /* Tipografía */
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --fs-hero: clamp(2.4rem, 5.6vw, 4.2rem);
+  --fs-h2: clamp(1.8rem, 3.6vw, 2.8rem);
+  --fs-h3: 1.2rem;
+  --fs-body: 1rem;
+  --fs-lead: clamp(1.05rem, 1.6vw, 1.25rem);
+
+  /* Espaciados y formas */
+  --container: 1160px;
+  --gutter: clamp(1.1rem, 4vw, 2rem);
+  --section-y: clamp(4rem, 9vw, 7.5rem);
+  --radius: 16px;
+  --radius-lg: 24px;
+
+  /* Efectos */
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 10px 40px rgba(124, 92, 255, 0.35);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t: 0.25s;
+}

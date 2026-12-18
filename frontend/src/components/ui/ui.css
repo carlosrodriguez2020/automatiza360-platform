@@ -1,0 +1,90 @@
+/* Contenedor */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Botones */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform var(--t) var(--ease), box-shadow var(--t) var(--ease), background var(--t), border-color var(--t);
+}
+.btn--md { padding: 0.65rem 1.25rem; font-size: 0.95rem; }
+.btn--lg { padding: 0.95rem 1.8rem; font-size: 1.05rem; }
+
+.btn--primary {
+  background: var(--grad-btn);
+  color: #fff;
+  box-shadow: var(--shadow-glow);
+}
+.btn--primary:hover { transform: translateY(-2px); box-shadow: 0 14px 50px rgba(124, 92, 255, 0.5); }
+.btn--primary:active { transform: translateY(0); }
+
+.btn--ghost {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+.btn--ghost:hover { background: rgba(255, 255, 255, 0.09); transform: translateY(-2px); }
+
+.btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+/* Encabezado de sección */
+.section-title { max-width: 720px; margin-bottom: clamp(2.2rem, 5vw, 3.6rem); }
+.section-title--center { margin-inline: auto; text-align: center; }
+.section-title h2 { font-size: var(--fs-h2); }
+.section-title p { margin-top: 1rem; color: var(--muted); font-size: var(--fs-lead); }
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: rgba(124, 92, 255, 0.12);
+  color: #c4b9ff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Tarjeta genérica reutilizable */
+.card {
+  height: 100%;
+  padding: 1.6rem;
+  background: linear-gradient(180deg, var(--surface), var(--bg-elev));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform var(--t) var(--ease), border-color var(--t), box-shadow var(--t);
+}
+.card:hover { transform: translateY(-4px); border-color: var(--border-strong); box-shadow: var(--shadow-card); }
+
+.icon-box {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 1.1rem;
+  border-radius: 12px;
+  background: rgba(124, 92, 255, 0.15);
+  color: #b9acff;
+}
+.card h3 { margin-bottom: 0.5rem; font-size: var(--fs-h3); }
+.card p { color: var(--muted); font-size: 0.97rem; }
+
+/* Rejilla de tarjetas */
+.grid { display: grid; gap: 1.25rem; }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .grid--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .grid--3 { grid-template-columns: 1fr; } }
