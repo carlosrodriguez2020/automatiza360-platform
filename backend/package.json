@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "node --watch --env-file=../.env src/server.js",
     "start": "node src/server.js",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "test": "vitest run --exclude **/*.int.test.js",
+    "test:integration": "vitest run int.test",
+    "test:watch": "vitest --exclude **/*.int.test.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
